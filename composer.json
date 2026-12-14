@@ -17,7 +17,8 @@
         "base"
     ],
     "extra": {
-        "preview_url": "https://templates.microweber.com/mobileapp/public"
+        "preview_url": "https://templates.microweber.com/mobileapp/public",
+        "target-dir": "MobileApp"
     },
-    "target-dir": "MobileApp"
+    "license": "MIT"
 }
