@@ -99,4 +99,38 @@
 		font-size: 62px;
 		font-weight: 700;
 	}
+
+	/*
+	 * White section copy (inline rgb(255,255,255) and the #mw-element rules
+	 * above) sits on a white section because the saved field drops the
+	 * background module. These colors are the template's own background
+	 * options. Attribute + .section beats section.section.
+	 */
+	section.section[field="layout-header-skin-6-module-layouts-1"] {
+		background-color: #9569ff;
+	}
+	section.section[field="layout-feature-skin-4-module-layouts-1--1"] {
+		background-color: #d042ff;
+	}
+	section.section[field="layout-titles-skin-2-module-layouts-1--2"] {
+		background-color: #ff7878;
+	}
+	section.section[field="layout-video-skin-2-module-layouts-1--3"] {
+		background-color: #ff7878;
+	}
+	section.section[field="layout-content-skin-43-module-layouts-1--4"] {
+		background-color: #74eaff;
+	}
+	section.section[field="layout-titles-skin-2-module-layouts-1--5"] {
+		background-color: #c0f8a7;
+	}
+	section.section[field="layout-feature-skin-3-module-layouts-1--6"] {
+		background-color: #c0f8a7;
+	}
+	section.section[field="layout-contacts-skin-2-module-layouts-1--7"] {
+		background-color: #9569ff;
+	}
+	section.section[field="layout-price-lists-skin-7-module-layouts-1--8"] {
+		background-color: #ffa9a9;
+	}
 }
