@@ -171,6 +171,13 @@
         </div>
         <p class="ma-copy">&copy; All Rights Reserved.</p>
     </footer>
+    <script>
+        document.querySelectorAll('section[field="layout-price-lists-skin-7-module-layouts-1--8"] button.btn:not(.btn-secondary)').forEach(function (btn) {
+            if (btn.textContent.trim() === 'Go Pro') {
+                btn.textContent = 'Switch to Pro';
+            }
+        });
+    </script>
 @endsection
 
 
