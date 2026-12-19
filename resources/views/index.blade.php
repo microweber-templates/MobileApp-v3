@@ -128,6 +128,17 @@
             margin-right: auto;
         }
     }
+    /* Desktop future heading: the saved spans are 62px and wrap the first sentence. */
+    @media (min-width: 1025px) {
+        body.MobileApp section[field="layout-titles-skin-2-module-layouts-1--5"] h2.element,
+        body.MobileApp section[field="layout-titles-skin-2-module-layouts-1--5"] h2.element :is(b, span) {
+            font-size: 52px !important;
+            line-height: 78px !important;
+        }
+        body.MobileApp section[field="layout-titles-skin-2-module-layouts-1--5"] h2.element :is(b, span) {
+            font-weight: 600 !important;
+        }
+    }
 </style>
 @endsection
 
