@@ -88,6 +88,10 @@
         border-color: rgb(255, 97, 97) !important;
         color: #fff !important;
     }
+    @media (min-width: 1025px) and (max-width: 1279px) {
+        body.MobileApp .ma-footer { padding-left: 24px; padding-right: 24px; }
+        body.MobileApp .ma-foot { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
     @media (max-width: 1024px) {
         body.MobileApp .top-header-background {
             height: 75px !important;
