@@ -165,8 +165,8 @@
                 <b class="ma-x">X</b>
                 <p class="ma-lead">Download our X app from the best marketplaces</p>
                 <div class="ma-badges">
-                    <img src="{{ template_asset('resources/assets/img/content/ppleapp-1png.png') }}" alt="" width="200" height="54">
-                    <img src="{{ template_asset('resources/assets/img/content/oogleapp-1png.png') }}" alt="" width="200" height="54">
+                    <img src="{{ template_asset('img/content/ppleapp-1png.png') }}" alt="" width="200" height="54">
+                    <img src="{{ template_asset('img/content/oogleapp-1png.png') }}" alt="" width="200" height="54">
                 </div>
                 <a class="ma-home" href="#home">HOME</a>
             </div>
