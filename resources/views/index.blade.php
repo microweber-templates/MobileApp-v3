@@ -168,7 +168,7 @@
                     <img src="{{ template_asset('img/content/ppleapp-1png.png') }}" alt="" width="200" height="54">
                     <img src="{{ template_asset('img/content/oogleapp-1png.png') }}" alt="" width="200" height="54">
                 </div>
-                <a class="ma-home" href="#home">HOME</a>
+                <a class="ma-home" href="{{ site_url() }}">HOME</a>
             </div>
             <div>
                 <p>Phone</p>
